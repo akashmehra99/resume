@@ -10,11 +10,11 @@
   <meta name="author" content="Akash Mehra" />
   <meta name="robots" content="index, follow" />
   <meta name="description"
-    content="Akash Mehra - Senior Full Stack Engineer with 11+ years of experience in React, Angular, Vue, Node.js, Go and AWS. Expert in microservices, GraphQL, CPQ systems, platform engineering and scalable web applications." />
+    content="Akash Mehra - Senior Full Stack Engineer | AI Systems with 12+ years experience in React, Node.js, Go, AWS. Built production AI systems: Intent Router (Go/Redis/gRPC, <10ms, 20 agents), Review Agent (LangGraph/Node.js, 80% accuracy, 40% faster PR reviews). Expert in LLM integration, MCP, LangGraph, CrewAI, multi-agent orchestration, platform engineering, CPQ systems." />
 
-  <meta property="og:title" content="Akash Mehra - Senior Full Stack Engineer" />
+  <meta property="og:title" content="Akash Mehra - Senior Full Stack Engineer | AI Systems" />
   <meta property="og:description"
-    content="Senior Full Stack Engineer with 11+ years of experience in React, Angular, Node.js, Go and AWS." />
+    content="Senior Full Stack Engineer | AI Systems with 12+ years experience. Built production AI agents: Intent Router (<10ms latency, 2x adoption), Review Agent (LangGraph, 40% faster PR reviews, 30% fewer defects). Expert in LLM integration, multi-agent systems, platform engineering." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://github.com/akashmehra99" />
 
@@ -55,7 +55,7 @@
         "name": "Bengaluru"
       },
       "experienceRequirements": "11+ years",
-      "skills": "React, Next.js, Angular, Vue, Node.js, Go, JavaScript, TypeScript, AWS, Docker, Kubernetes, Terraform, PostgreSQL, MongoDB, SQL, GraphQL, Microservices, Module Federation, Micro Frontends, Nx, Webpack, Jest, Vitest, Cypress, Playwright, CI/CD, GitHub Actions, Platform Engineering, CPQ Development, Performance Optimization, LLM Integration, MCP, CrewAI, LangChain"
+      "skills": "React, Next.js, Angular, Vue, Node.js, Go, JavaScript, TypeScript, AWS, Docker, Kubernetes, Terraform, PostgreSQL, MongoDB, SQL, GraphQL, Microservices, Module Federation, Micro Frontends, Nx, Webpack, Jest, Vitest, Cypress, Playwright, CI/CD, GitHub Actions, Platform Engineering, CPQ Development, Performance Optimization, LLM Integration, MCP, CrewAI, LangChain, LangGraph, Intent Router, AI Agent Orchestration, Code Review Automation"
     },
     "knowsAbout": [
       "Full Stack Development", "Frontend Development", "Backend Development",
@@ -68,7 +68,8 @@
       "CPQ Development", "Performance Optimization", "Scalable Architecture",
       "LLM Integration", "Model Context Protocol", "CrewAI", "LangChain", "LangGraph", "Ollama",
       "GitHub Copilot", "n8n", "Accessibility", "WCAG", "Agile", "Scrum",
-      "Technical Leadership", "Mentoring", "Code Review"
+      "Technical Leadership", "Mentoring", "Code Review",
+      "AI Agent Orchestration", "Intent Routing", "Multi-Agent Systems", "Code Review Automation", "SDLC Automation", "LangGraph", "AI-Generated Code Review"
     ]
   }
   </script>
@@ -79,7 +80,7 @@
 
     <header class="resume-header">
       <h1 id="full-name" itemprop="name" data-field="fullName">Akash Mehra</h1>
-      <p class="headline" itemprop="jobTitle" data-field="headline">Senior Software Engineer | Full Stack | Platform Engineering | AI Systems</p>
+      <p class="headline" itemprop="jobTitle" data-field="headline">Senior Full Stack Engineer | AI Systems | Platform Engineering</p>
 
       <ul class="contact-list">
         <li itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
@@ -106,13 +107,15 @@
       <h2 id="summary-heading" data-field="summaryHeading">Professional Summary</h2>
       <div data-field="summary" itemprop="description">
         <p data-field="summaryPoint">
-          Senior Software Engineer with 12+ years designing and scaling web platforms across enterprise SaaS, retail,
+          Senior Full Stack Engineer with 12+ years designing and scaling web platforms across enterprise SaaS, retail,
           and communications. Founded and led a Platform Engineering team, owning technical strategy for a self-service
           developer platform spanning CI/CD, Infrastructure as Code, observability, and service catalog. Architected
           micro frontend and backend service systems for a CPQ product serving 500K+ users, and led frontend for
           platforms supporting 1M+ users and 50K+ concurrent sessions. Sets cross-team architecture, deployment, and
           testing standards, and drives LLM and MCP tooling adoption that raised developer productivity 60% and cut
-          defect count 70%.
+          defect count 70%. Recently built production AI systems: an Intent Router (Go, Redis, gRPC) directing 2K
+          daily requests across 20 agents at <10ms latency, and a LangGraph + Node.js Review Agent embedded in Nova
+          SDLC that reviews AI-generated PRs with 80% accuracy, cutting PR review cycle 40% and defects 30%.
         </p>
       </div>
     </section>
@@ -140,6 +143,12 @@
           </li>
           <li data-field="responsibility">
             Built an AI bot agent in Go and CrewAI with MCPs connected to Salesforce and the EIS layer, enabling partner sellers to create quotes through a chat interface, reducing quote creation time by 20% and increasing quote acceptance by 30%.
+          </li>
+          <li data-field="responsibility">
+            Designed and built an Intent Router in Go with Redis and gRPC that maintains a registry of 20+ agents across DocuSign, routing requests to the correct agent in <10ms (p99) for 2K+ requests/day, driving 2x increase in agent adoption by eliminating manual agent discovery on Slack.
+          </li>
+          <li data-field="responsibility">
+            Implemented a Review Agent embedded in Nova SDLC using LangGraph and Node.js that reviews AI-generated pull requests with 80% accuracy, reducing PR review cycle time by 40% and defect count by 30% through automated code analysis and feedback.
           </li>
           <li data-field="responsibility">
             Formed and led the Platform Engineering team delivering a self-service developer platform spanning CI/CD, Infrastructure as Code, observability, and service catalog; standardized deployments on AWS EKS using GitHub Actions and Terraform, improving developer onboarding and deployment frequency while enforcing security and compliance.
@@ -324,7 +333,7 @@
 
         <dt>Backend</dt>
         <dd>Node.js, Express, NestJS, Go, Spring Boot, GraphQL, REST APIs, Microservices, API Design, Event-Driven
-          Architecture, Apache Kafka, Message Queues</dd>
+          Architecture, Apache Kafka, Message Queues, gRPC, Redis, Service Discovery</dd>
 
         <dt>Databases</dt>
         <dd>PostgreSQL, MongoDB, DynamoDB, Redis, SQL / Relational Databases, NoSQL, Database Design, Query Optimization</dd>
@@ -339,7 +348,8 @@
 
         <dt>AI &amp; Automation</dt>
         <dd>LLM Integration, MCP (Model Context Protocol), CrewAI, LangChain, LangGraph, Ollama, GitHub Copilot, Claude
-          CLI, n8n, Custom AI Agents, Workflow Automation</dd>
+          CLI, n8n, Custom AI Agents, Workflow Automation, Intent Routing, Multi-Agent Orchestration, AI Code Review,
+          SDLC Automation, Agent Registry &amp; Discovery</dd>
 
         <dt>Build &amp; Tooling</dt>
         <dd>Webpack, Rollup, Parcel, Babel, Monorepo, CLI Development, Design Systems</dd>
